@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CodTech - Certificate</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="overlay" class="overlay"></div>
+
+  <aside id="sidebar" class="sidebar">
+    <div class="logo">CodTech</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="courses.html">Courses</a>
+      <a href="certificate.html" class="active">Certificate</a>
+      <a href="profile.html">Profile</a>
+    </nav>
+  </aside>
+
+  <main class="main-content container">
+    <header>
+      <button id="menuBtn" class="menu-btn">☰</button>
+      <div id="darkToggle" class="dark-toggle">🌙</div>
+    </header>
+
+    <section class="certificate-section glass">
+      <h1>Congratulations!</h1>
+      <div class="certificate-box">
+        <h2>Certificate of Completion</h2>
+        <p>This is to certify that</p>
+        <h3 id="certName">Student Name</h3>
+        <p>has successfully completed the course</p>
+        <h3 id="certCourse">Course Title</h3>
+        <p>on CodTech E-Learning Platform</p>
+        <p><strong>Date:</strong> <span id="certDate"></span></p>
+        <button onclick="window.print()" class="btn">Download / Print Certificate</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
